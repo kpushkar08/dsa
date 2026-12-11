@@ -60,7 +60,7 @@ Every program in this repository is written in standard C (`-Wall -Wextra -std=c
 | **Binary Heap** | — | $O(n)$ | $O(\log n)$ | $O(\log n)$ | $O(n)$ |
 | **Hash Table (Avg)** | — | $O(1)$ | $O(1)$ | $O(1)$ | $O(n)$ |
 
-<sub>$^*$Sorted array via Binary Search. 
+<sub>$^*$Sorted array via Binary . 
 ### Sorting Algorithms
 
 | Algorithm | Best | Average | Worst | Auxiliary Space | Stable |
